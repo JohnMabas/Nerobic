@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Nav_bar  */
+
+
+
+.nav_bar {
+    display: flex;
+    justify-content: space-between;
+    width: 95%;
+    height: 50px;
+    margin: 40px;
+    padding: 47px;
+    /* border: 1px solid black; */
+
+}
+.nav_bar .logo {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+}
+
+.nav_bar, ul, li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px;
+}
+
+.nav_bar .btn {
+    width: 100px;
+    height: 40px;
+    border: 1px solid black;
+    border-radius: 24px;
+    background: black;
+    color: white;
+    font-size: 14px;
+}
+
+/* ending Nav_bar  */
+
+
+/* Heading  */
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 20px;
+}
+
+.heading .heading_text {
+    margin-top: 50px;
+}
+
+/* .heading .heading_text p {
+    margin-top: 10px;
+    font-size: 13px;
+} */
+
+.heading .heading_text h1 {
+    font-size: 50px;
+    
+}
+
+.heading .heading_text .headingText_btn {
+    display: flex;
+    margin: 20px;
+    
+}
+
+.heading .heading_text .headingText_btn .btn_text1 {
+    width: 150px;
+    height: 37px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 30px;
+    background: black;
+    color: white;
+
+}
+
+.heading .heading_text .headingText_btn .btn_text2 {
+    width: 150px;
+    height: 37px;
+    margin: 10px;
+    border: 1px solid black;
+    border-radius: 30px;
+    background: white;
+    color: black;
+
+}
+
+.heading .heading_img, img {
+    /* border: 1px solid black; */
+    /* border-radius: 20px ; */
+    
+}
+
+.heading_icons img {
+    margin: 10px;
+    align-items: center;
+
+}
+
+.heading_icons {
+    /* width: 100px; */
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+
+/* focus  */
+
+.focus_text {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.focus_text h2 {
+    font-size: 43px;
+    padding: 10px;
+}
+
+.focus_flex {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+
+.focus_flex > div i {
+    margin: 30px;
+    padding: 10px;
+    width: 50px;
+    background: white;
+    color: black;
+    border: 1px solid white;
+    border-radius: 50px;
+    height: 35px;
+    font-size: 20px;
+    /* align-items: center; */
+}
+
+.focus_flex > div {
+    width: 400px;
+    height: 300px;
+    border: 1px solid black;
+    background: black;
+    color: white;
+    text-align: center;
+}
+
+.focus_flex > div h3, h1  {
+    margin: 20px, 20px 10px;
+    padding: 20px;
+}
+
+/* clarity */
+
+.clarity {
+    display: flex;
+    justify-content: space-between;
+    margin: 22px;
+    padding: 30px;
+    height: 150px;
+}
+
+.clarity h2 {
+    font-size: 37px;
+}
+
+.clarity p {
+    margin: 30px;
+}
+
+.clarity_img {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+}
+
+.clarity_img .clarity_text {
+    margin: 20px;
+    padding: 30px;
+}
+
+.clarity_img .clarity_text h3 {
+    font-size: 40px;
+    padding: 9px;
+
+  
+}
+
+.clarity_img .clarity_text p {
+    padding: 9px;
+
+    
+}
+
+.clarity_img .clarity_text button {
+    width: 50%;
+    height: 40px;
+    padding: 9px;
+    margin: 9px;
+    border: 1px solid black;
+    border-radius: 20px;
+    background: black;
+    color: white;
+}
+
+.design_con {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 20px;
+    
+}
+
+.design_con .design_text  {
+    margin: 20px;
+    padding: 20px;
+    
+}
+
+.design_con .design_text h3 {
+    padding: 20px;
+    /* margin: 20px; */
+    font-size: 30px;
+}
+
+.design_con .design_text p {
+    font-size: 15px;
+}
+
+ .design_text .design_num {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30%;
+    padding: 20px;
+}
+
+.what {
+    margin: 16px;
+    padding: 10px;
+    height: 10%;
+}
+
+.what > div {
+    padding: 17px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.what > div h3 {
+    padding: 10px;
+    /* margin-left: 3px; */
+    /* margin: 10px; */
+
+}
+
+.build {
+    margin: 24px;
+    padding: 50px;
+    text-align: center;
+    background: black;
+    color: white;
+    border: 1px solid black;
+    height: 450px; 
+    margin-top: 80px;
+}
+
+.build > div {
+    padding: 89px;
+}
+
+.build > div h3 {
+    font-size: 46px;
+    padding: 10px;
+}
+
+.build > div p {
+    font-size: 12px;
+    padding: 10px;
+}
+
+.build > div button {
+    border: 1px solid black;
+    border-radius: 20px;
+    width: 150px;
+    height: 33px;
+}
+
+footer {
+    text-align: center;
+    background: black;
+    color: white;
+    height: 300px;
+    margin-top: 100px;
+
+}
+
+footer h3 {
+    padding: 20px;
+    margin: 20;
+}
+
+footer h1 {
+    margin: 60px;
+    /* padding: 30px; */
+    font-size: 80px;
+    /* width: 100px; */
+    height: 50px;
+    color: rgb(73, 70, 70);
+}
+
+footer .footer_li a {
+    /* display: flex;
+    justify-content: space-between; */
+    align-items: center;
+    width: 100px;
+    color: white;
+    margin-right: 50px;
+    text-decoration: none;
+  
+}
+
+footer .footer_li {
+    display: flex;
+    justify-content: center;
+}
+
+
+
